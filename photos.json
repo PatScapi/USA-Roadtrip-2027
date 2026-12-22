@@ -112,5 +112,117 @@
       "url": "https://cdn.pixabay.com/photo/2020/11/14/04/32/grand-canyon-5740732_1280.jpg",
       "source": "https://pixabay.com/photos/grand-canyon-national-park-arizona-5740732/"
     }
+  ],
+  "Bryce-Canyon": [
+    {
+      "title": "Hoodoos",
+      "url": "https://cdn.pixabay.com/photo/2016/09/21/13/29/landscape-1684805_640.jpg",
+      "source": "https://pixabay.com/photos/hoodoos-bryce-canyon-utah-rock-1684805/"
+    },
+    {
+      "title": "Bryce Canyon met boom",
+      "url": "https://cdn.pixabay.com/photo/2016/12/11/11/23/bryce-canyon-1899217_1280.jpg",
+      "source": "https://pixabay.com/photos/bryce-canyon-hoodos-usa-tree-1899217/"
+    },
+    {
+      "title": "Bryce Canyon in sneeuw",
+      "url": "https://cdn.pixabay.com/photo/2017/04/26/18/22/bryce-2263313_1280.jpg",
+      "source": "https://pixabay.com/photos/bryce-canyon-hoodoos-park-utah-2263313/"
+    },
+    {
+      "title": "Rotsformaties",
+      "url": "https://cdn.pixabay.com/photo/2012/10/11/20/32/hoodoos-60881_960_720.jpg",
+      "source": "https://pixabay.com/photos/hoodoos-bryce-canyon-60881/"
+    },
+    {
+      "title": "Panorama Bryce",
+      "url": "https://cdn.pixabay.com/photo/2020/05/25/03/56/bryce-canyon-5216849_640.jpg",
+      "source": "https://pixabay.com/photos/search/hoodoos/"
+    }
+  ],
+  "Yosemite": [
+    {
+      "title": "Half Dome",
+      "url": "https://cdn.pixabay.com/photo/2013/12/19/19/29/half-dome-231015_1280.jpg",
+      "source": "https://pixabay.com/photos/half-dome-yosemite-valley-nature-231015/"
+    },
+    {
+      "title": "El Capitan",
+      "url": "https://cdn.pixabay.com/photo/2020/03/15/12/31/el-capitan-4933472_1280.jpg",
+      "source": "https://pixabay.com/photos/el-capitan-california-yosemite-4933472/"
+    },
+    {
+      "title": "Yosemite Falls",
+      "url": "https://cdn.pixabay.com/photo/2016/09/26/06/56/waterfall-1695364_1280.jpg",
+      "source": "https://pixabay.com/photos/waterfall-yosemite-yosemite-falls-1695364/"
+    },
+    {
+      "title": "Yosemite Valley",
+      "url": "https://cdn.pixabay.com/photo/2017/05/30/04/36/yosemite-2355773_1280.jpg",
+      "source": "https://pixabay.com/photos/yosemite-el-capitan-california-2355773/"
+    },
+    {
+      "title": "El Capitan met waterval",
+      "url": "https://cdn.pixabay.com/photo/2017/08/10/07/33/el-capitan-2619523_960_720.jpg",
+      "source": "https://pixabay.com/photos/el-capitan-yosemite-california-2619523/"
+    }
+  ],
+  "Las-Vegas": [
+    {
+      "title": "Las Vegas Strip",
+      "url": "https://cdn.pixabay.com/photo/2013/04/18/05/47/vegas-105507_960_720.jpg",
+      "source": "https://pixabay.com/photos/vegas-strip-night-sky-las-vegas-105507/"
+    },
+    {
+      "title": "Skyline bij nacht",
+      "url": "https://cdn.pixabay.com/photo/2014/07/17/12/34/las-vegas-395426_1280.jpg",
+      "source": "https://pixabay.com/photos/las-vegas-nevada-night-evening-395426/"
+    },
+    {
+      "title": "Skyline vanuit het noorden",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Las_Vegas_Skyline_at_night_North_%287314937576%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Skyline_at_night_North_(7314937576).jpg"
+    },
+    {
+      "title": "Paris Las Vegas",
+      "url": "https://cdn.pixabay.com/photo/2016/11/21/17/34/las-vegas-1846684_1280.jpg",
+      "source": "https://pixabay.com/ko/images/search/paris%20eiffel%20tower/"
+    }
+  ],
+  "Palm-Springs": [
+    {
+      "title": "Palmen en bergen",
+      "url": "https://cdn.pixabay.com/photo/2016/08/11/23/48/palm-springs-1587288_640.jpg",
+      "source": "https://pixabay.com/photos/palm-springs-california-palm-trees-1587288/"
+    },
+    {
+      "title": "Palmen bij zonsondergang",
+      "url": "https://cdn.pixabay.com/photo/2016/10/25/06/51/palmsprings-1767998_1280.jpg",
+      "source": "https://pixabay.com/photos/palmsprings-palmtrees-sunset-dusk-1767998/"
+    },
+    {
+      "title": "Palmen in Palm Springs",
+      "url": "https://images.pexels.com/photos/30654239/pexels-photo-30654239/free-photo-of-lush-palm-trees-in-sunny-palm-springs-california.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "source": "https://www.pexels.com/photo/lush-palm-trees-in-sunny-palm-springs-california-30654239/"
+    }
+  ],
+  "Bakersfield": [
+    {
+      "title": "Kern River",
+      "url": "https://cdn.pixabay.com/photo/2016/09/25/10/33/kern-river-1693392_1280.jpg",
+      "source": "https://pixabay.com/photos/kern-river-outdoors-nature-water-1693392/"
+    },
+    {
+      "title": "Downtown Bakersfield",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/DowntownBakersfield.jpg",
+      "source": "https://en.wikipedia.org/wiki/File:DowntownBakersfield.jpg"
+    }
+  ],
+  "Page": [
+    {
+      "title": "Horseshoe Bend",
+      "url": "https://cdn.pixabay.com/photo/2019/06/14/15/05/grand-canyon-4273791_640.jpg",
+      "source": "https://pixabay.com/photos/grand-canyon-arizona-red-rocks-10620333/"
+    }
   ]
 }
