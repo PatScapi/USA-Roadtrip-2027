@@ -25,5 +25,92 @@
       "url": "https://cdn.pixabay.com/photo/2016/03/13/18/10/san-francisco-1254172_1280.jpg",
       "source": "https://pixabay.com/photos/san-francisco-skyline-architecture-1254172/"
     }
+  ],
+  "Santa-Maria": [
+    {
+      "title": "Pismo Beach",
+      "url": "https://cdn.pixabay.com/photo/2018/08/11/13/30/pismo-beach-3598669_1280.jpg",
+      "source": "https://pixabay.com/photos/pismo-beach-california-usa-3598669/"
+    },
+    {
+      "title": "Duinen bij Pismo",
+      "url": "https://cdn.pixabay.com/photo/2014/06/03/06/13/pismo-360989_1280.jpg",
+      "source": "https://pixabay.com/photos/pismo-dunes-california-360989/"
+    },
+    {
+      "title": "Pier van Pismo Beach",
+      "url": "https://cdn.pixabay.com/photo/2016/08/11/23/48/pismo-beach-1587289_960_720.jpg",
+      "source": "https://pixabay.com/photos/pismo-beach-california-pier-1587289/"
+    },
+    {
+      "title": "Bloemen aan de kust",
+      "url": "https://cdn.pixabay.com/photo/2018/08/11/13/36/pismo-beach-3598677_1280.jpg",
+      "source": "https://pixabay.com/photos/pismo-beach-california-usa-flower-3598677/"
+    }
+  ],
+  "Los-Angeles": [
+    {
+      "title": "Griffith Observatory",
+      "url": "https://cdn.pixabay.com/photo/2016/11/17/20/44/griffith-observatory-1832661_960_720.jpg",
+      "source": "https://pixabay.com/photos/griffith-observatory-1832661/"
+    },
+    {
+      "title": "Griffith Observatory",
+      "url": "https://cdn.pixabay.com/photo/2019/04/27/01/26/griffith-observatory-4159105_1280.jpg",
+      "source": "https://pixabay.com/photos/griffith-observatory-los-angeles-4159105/"
+    },
+    {
+      "title": "Griffith bij zonsondergang",
+      "url": "https://cdn.pixabay.com/photo/2018/12/27/13/24/griffith-observatory-3897616_1280.jpg",
+      "source": "https://pixabay.com/photos/griffith-observatory-los-angeles-3897616/"
+    }
+  ],
+  "Scottsdale": [
+    {
+      "title": "Sonorawoestijn",
+      "url": "https://cdn.pixabay.com/photo/2019/02/26/07/39/saguaro-view-4021325_1280.jpg",
+      "source": "https://pixabay.com/photos/saguaro-view-4021325/"
+    },
+    {
+      "title": "Saguaro-cactus",
+      "url": "https://cdn.pixabay.com/photo/2017/11/15/05/14/saguaro-2950882_1280.jpg",
+      "source": "https://pixabay.com/photos/saguaro-desert-sonoran-arizona-2950882/"
+    },
+    {
+      "title": "Cactussen in Arizona",
+      "url": "https://cdn.pixabay.com/photo/2015/10/04/05/58/arizona-970697_1280.jpg",
+      "source": "https://pixabay.com/photos/arizona-saguaro-cactus-desert-970697/"
+    },
+    {
+      "title": "Woestijnlandschap",
+      "url": "https://cdn.pixabay.com/photo/2013/12/23/00/56/saguaro-232763_1280.jpg",
+      "source": "https://pixabay.com/photos/saguaro-arizona-landscape-cacti-232763/"
+    },
+    {
+      "title": "Saguaro bij zonsondergang",
+      "url": "https://cdn.pixabay.com/photo/2017/09/04/18/50/saguaro-2714996_1280.jpg",
+      "source": "https://pixabay.com/photos/search/saguaro-rose-arizona/"
+    }
+  ],
+  "Moab": [
+    {
+      "title": "Rotsboog bij Moab",
+      "url": "https://cdn.pixabay.com/photo/2016/04/12/06/01/moab-1323785_1280.jpg",
+      "source": "https://pixabay.com/photos/moab-utah-arches-desert-landscape-1323785/"
+    }
+  ],
+  "Capitol-Reef": [
+    {
+      "title": "Capitol Reef rotsen",
+      "url": "https://cdn.pixabay.com/photo/2015/02/03/05/24/capitol-reef-622042_960_720.jpg",
+      "source": "https://pixabay.com/photos/capitol-reef-rock-national-park-usa-622042/"
+    }
+  ],
+  "Grand-Canyon": [
+    {
+      "title": "Grand Canyon met Colorado River",
+      "url": "https://cdn.pixabay.com/photo/2020/11/14/04/32/grand-canyon-5740732_1280.jpg",
+      "source": "https://pixabay.com/photos/grand-canyon-national-park-arizona-5740732/"
+    }
   ]
 }
