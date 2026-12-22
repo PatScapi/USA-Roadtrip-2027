@@ -50,46 +50,56 @@
   ],
   "Los-Angeles": [
     {
-      "title": "Griffith Observatory",
-      "url": "https://cdn.pixabay.com/photo/2016/11/17/20/44/griffith-observatory-1832661_960_720.jpg",
-      "source": "https://pixabay.com/photos/griffith-observatory-1832661/"
+      "title": "Hollywood Sign",
+      "url": "https://cdn.pixabay.com/photo/2019/09/03/08/06/hollywood-4448909_1280.jpg",
+      "source": "https://pixabay.com/photos/hollywood-sign-la-los-angeles-4448909/"
     },
     {
-      "title": "Griffith Observatory",
-      "url": "https://cdn.pixabay.com/photo/2019/04/27/01/26/griffith-observatory-4159105_1280.jpg",
-      "source": "https://pixabay.com/photos/griffith-observatory-los-angeles-4159105/"
+      "title": "Universal Studios Hollywood",
+      "url": "https://images.pexels.com/photos/5246036/pexels-photo-5246036.jpeg?auto=compress&w=1260&h=750&dpr=1",
+      "source": "https://www.pexels.com/photo/universal-studios-in-hollywood-5246036/"
     },
     {
-      "title": "Griffith bij zonsondergang",
-      "url": "https://cdn.pixabay.com/photo/2018/12/27/13/24/griffith-observatory-3897616_1280.jpg",
-      "source": "https://pixabay.com/photos/griffith-observatory-los-angeles-3897616/"
+      "title": "Disneyland Anaheim",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sleeping_Beauty_Castle_Disneyland_Anaheim_2013.jpg/1920px-Sleeping_Beauty_Castle_Disneyland_Anaheim_2013.jpg?20131012111715",
+      "source": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_Disneyland_Anaheim_2013.jpg"
+    },
+    {
+      "title": "Hoogbouw Downtown LA",
+      "url": "https://cdn.pixabay.com/photo/2017/07/15/12/11/los-angeles-2506269_960_720.jpg",
+      "source": "https://pixabay.com/photos/los-angeles-california-skyscrapers-2506269/"
+    },
+    {
+      "title": "Skyscrapers Los Angeles",
+      "url": "https://www.goodfreephotos.com/albums/united-states/california/los-angeles/towers-and-skyscrapers-hdr-in-downtown-california.jpg",
+      "source": "https://www.goodfreephotos.com/public-domain-images/towers-and-skyscrapers-hdr-in-downtown-california.jpg.php"
     }
   ],
   "Scottsdale": [
     {
+      "title": "Downtown Scottsdale bij zonsondergang",
+      "url": "https://cdn.pixabay.com/photo/2019/09/11/22/33/downtown-4470084_960_720.jpg",
+      "source": "https://pixabay.com/photos/downtown-scottsdale-arizona-phoenix-4470084/"
+    },
+    {
+      "title": "Old Town Scottsdale",
+      "url": "https://cdn.aglty.io/emsb/inspirations/img/articles/2025-spring/old-town-scottsdale-sunset-9-16.jpg",
+      "source": "http://www.markifinity.com/inspirations/articles/scottsdale-offers-interesting-accessible-options-for-those-exploring-arizona"
+    },
+    {
+      "title": "Scottsdale Waterfront",
+      "url": "https://fullsuitcase.com/wp-content/uploads/2021/06/Old-Town-Scottsdale-in-Arizona.jpg",
+      "source": "https://fullsuitcase.com/phoenix-scottsdale-itinerary/"
+    },
+    {
+      "title": "Stad en kanaal",
+      "url": "https://blog.polco.us/hubfs/Imported_Blog_Media/botel_stephen-Downtown_Scottsdale_Waterfront-and-Soleria-Bridge-scaled.jpg",
+      "source": "https://blog.polco.us/scottsdale-global-destination-business"
+    },
+    {
       "title": "Sonorawoestijn",
       "url": "https://cdn.pixabay.com/photo/2019/02/26/07/39/saguaro-view-4021325_1280.jpg",
       "source": "https://pixabay.com/photos/saguaro-view-4021325/"
-    },
-    {
-      "title": "Saguaro-cactus",
-      "url": "https://cdn.pixabay.com/photo/2017/11/15/05/14/saguaro-2950882_1280.jpg",
-      "source": "https://pixabay.com/photos/saguaro-desert-sonoran-arizona-2950882/"
-    },
-    {
-      "title": "Cactussen in Arizona",
-      "url": "https://cdn.pixabay.com/photo/2015/10/04/05/58/arizona-970697_1280.jpg",
-      "source": "https://pixabay.com/photos/arizona-saguaro-cactus-desert-970697/"
-    },
-    {
-      "title": "Woestijnlandschap",
-      "url": "https://cdn.pixabay.com/photo/2013/12/23/00/56/saguaro-232763_1280.jpg",
-      "source": "https://pixabay.com/photos/saguaro-arizona-landscape-cacti-232763/"
-    },
-    {
-      "title": "Saguaro bij zonsondergang",
-      "url": "https://cdn.pixabay.com/photo/2017/09/04/18/50/saguaro-2714996_1280.jpg",
-      "source": "https://pixabay.com/photos/search/saguaro-rose-arizona/"
     }
   ],
   "Moab": [
