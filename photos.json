@@ -204,6 +204,16 @@
       "title": "Palmen in Palm Springs",
       "url": "https://images.pexels.com/photos/30654239/pexels-photo-30654239/free-photo-of-lush-palm-trees-in-sunny-palm-springs-california.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       "source": "https://www.pexels.com/photo/lush-palm-trees-in-sunny-palm-springs-california-30654239/"
+    },
+    {
+      "title": "Joshua Tree, woestijn bij Palm Springs",
+      "url": "https://cdn.pixabay.com/photo/2013/01/08/10/42/joshua-tree-national-park-74399_960_720.jpg",
+      "source": "https://pixabay.com/photos/joshua-tree-national-park-74399/"
+    },
+    {
+      "title": "Joshua Tree bij zonsondergang",
+      "url": "https://cdn.pixabay.com/photo/2020/01/22/01/53/joshua-tree-4784339_1280.jpg",
+      "source": "https://pixabay.com/photos/joshua-tree-joshua-tree-np-4784339/"
     }
   ],
   "Bakersfield": [
@@ -216,13 +226,48 @@
       "title": "Downtown Bakersfield",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/DowntownBakersfield.jpg",
       "source": "https://en.wikipedia.org/wiki/File:DowntownBakersfield.jpg"
+    },
+    {
+      "title": "Sequoia-bos in de regio",
+      "url": "https://cdn.pixabay.com/photo/2020/03/12/23/59/sequoia-4926466_1280.jpg",
+      "source": "https://pixabay.com/photos/search/sequoia-national-park/"
+    },
+    {
+      "title": "Weg door Sequoia National Park",
+      "url": "https://cdn.pixabay.com/photo/2015/04/13/05/11/sequoia-720000_1280.jpg",
+      "source": "https://pixabay.com/photos/sequoia-national-park-trees-forest-720000/"
+    },
+    {
+      "title": "Rotsen in Sequoia National Park",
+      "url": "https://cdn.pixabay.com/photo/2020/01/14/13/34/sequoia-national-park-4765067_1280.jpg",
+      "source": "https://pixabay.com/photos/search/sequoia-national-park/"
     }
   ],
   "Page": [
     {
       "title": "Horseshoe Bend",
-      "url": "https://cdn.pixabay.com/photo/2019/06/14/15/05/grand-canyon-4273791_640.jpg",
-      "source": "https://pixabay.com/photos/grand-canyon-arizona-red-rocks-10620333/"
+      "url": "https://cdn.pixabay.com/photo/2020/05/04/16/02/horseshoe-bend-5129704_960_720.jpg",
+      "source": "https://pixabay.com/photos/horseshoe-bend-arizona-southwest-5129704/"
+    },
+    {
+      "title": "Horseshoe Bend bij zonsondergang",
+      "url": "https://cdn.pixabay.com/photo/2019/01/20/22/32/arizona-3944906_1280.jpg",
+      "source": "https://pixabay.com/photos/arizona-horseshoe-bend-desert-river-3944906/"
+    },
+    {
+      "title": "Antelope Canyon",
+      "url": "https://cdn.pixabay.com/photo/2023/06/06/17/58/antelope-canyon-8045243_1280.jpg",
+      "source": "https://pixabay.com/photos/antelope-canyon-arizona-canyon-8045243/"
+    },
+    {
+      "title": "Lake Powell",
+      "url": "https://cdn.pixabay.com/photo/2012/06/24/18/06/lake-powell-50677_1280.jpg",
+      "source": "https://pixabay.com/photos/lake-powell-boats-outdoor-activity-50677/"
+    },
+    {
+      "title": "Upper Antelope Canyon",
+      "url": "https://cdn.pixabay.com/photo/2016/11/27/13/54/upper-antelope-canyon-1862926_1280.jpg",
+      "source": "https://pixabay.com/photos/upper-antelope-canyon-arizona-navajo-1862926/"
     }
   ]
 }
