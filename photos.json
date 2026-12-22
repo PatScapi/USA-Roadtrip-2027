@@ -1,0 +1,29 @@
+{
+  "San-Francisco": [
+    {
+      "title": "Golden Gate Bridge",
+      "url": "https://cdn.pixabay.com/photo/2015/09/05/21/44/golden-gate-bridge-925547_1280.jpg",
+      "source": "https://pixabay.com/photos/golden-gate-bridge-san-francisco-925547/"
+    },
+    {
+      "title": "Historische cable car",
+      "url": "https://cdn.pixabay.com/photo/2012/06/29/18/22/san-francisco-51002_1280.jpg",
+      "source": "https://pixabay.com/photos/san-francisco-cable-car-alcatraz-51002/"
+    },
+    {
+      "title": "Alcatraz Island",
+      "url": "https://cdn.pixabay.com/photo/2015/09/26/13/50/alcatraz-island-959106_1280.jpg",
+      "source": "https://pixabay.com/photos/alcatraz-island-alcatraz-island-san-959106/"
+    },
+    {
+      "title": "Painted Ladies",
+      "url": "https://cdn.pixabay.com/photo/2018/07/18/22/14/painted-ladies-3547486_1280.jpg",
+      "source": "https://pixabay.com/photos/painted-ladies-san-francisco-3547486/"
+    },
+    {
+      "title": "Skyline San Francisco",
+      "url": "https://cdn.pixabay.com/photo/2016/03/13/18/10/san-francisco-1254172_1280.jpg",
+      "source": "https://pixabay.com/photos/san-francisco-skyline-architecture-1254172/"
+    }
+  ]
+}
