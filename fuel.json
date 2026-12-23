@@ -297,6 +297,54 @@
       "lat": 37.301834,
       "address": "1415 R St",
       "source": "turn123business61"
+    },
+    {
+      "name": "Shell",
+      "place": "Cambria, CA",
+      "lon": -121.102234,
+      "lat": 35.56858,
+      "address": "589 Main St",
+      "source": "turn124business143"
+    },
+    {
+      "name": "Exxon / 7-Eleven",
+      "place": "Mexican Hat, UT",
+      "lon": -109.85998,
+      "lat": 37.149002,
+      "address": "2956 S Highway 163",
+      "source": "turn124business148"
+    },
+    {
+      "name": "Sinclair",
+      "place": "Boulder, UT",
+      "lon": -111.438835,
+      "lat": 37.899216,
+      "address": "840 UT-12",
+      "source": "turn124business149"
+    },
+    {
+      "name": "Chevron Desert View",
+      "place": "Grand Canyon Desert View, AZ",
+      "lon": -111.82645,
+      "lat": 36.040478,
+      "address": "1 Desert View Rd",
+      "source": "turn124business160"
+    },
+    {
+      "name": "Texaco",
+      "place": "Tusayan, AZ",
+      "lon": -112.125725,
+      "lat": 35.973763,
+      "address": "439 AZ-64",
+      "source": "turn124business159"
+    },
+    {
+      "name": "Chevron",
+      "place": "Kingman, AZ",
+      "lon": -114.07543,
+      "lat": 35.19589,
+      "address": "1224 W Beale St",
+      "source": "turn124business146"
     }
   ]
 }
