@@ -1,0 +1,46 @@
+{
+  "stations": [
+    {
+      "name": "Hollow Mountain",
+      "place": "Hanksville, UT",
+      "lon": -110.70465,
+      "lat": 38.373764
+    },
+    {
+      "name": "Love's Travel Stop #792",
+      "place": "Green River, UT",
+      "lon": -110.18522,
+      "lat": 38.99512
+    },
+    {
+      "name": "Chevron",
+      "place": "Kayenta, AZ",
+      "lon": -110.24743,
+      "lat": 36.70709
+    },
+    {
+      "name": "Speedway",
+      "place": "Kayenta, AZ",
+      "lon": -110.2466,
+      "lat": 36.708378
+    },
+    {
+      "name": "Chevron",
+      "place": "Baker, CA",
+      "lon": -116.068985,
+      "lat": 35.26873
+    },
+    {
+      "name": "Baker Travel Plaza",
+      "place": "Baker, CA",
+      "lon": -116.057236,
+      "lat": 35.277683
+    },
+    {
+      "name": "Shell",
+      "place": "Baker, CA",
+      "lon": -116.06939,
+      "lat": 35.269356
+    }
+  ]
+}
