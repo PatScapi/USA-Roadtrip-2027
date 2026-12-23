@@ -135,7 +135,7 @@ highlights.forEach(h=>{const [name,date,desc,lat,lng,cls,q,url]=h;const tourUrl=
     el.addEventListener('click',()=>{
       const netflix='https://www.netflix.com/search?q='+encodeURIComponent(film);
       const filmSlug=film.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-      const justwatch='https://www.justwatch.com/nl/film/'+filmSlug;
+      const justwatch='https://www.justwatch.com/nl/movie/'+filmSlug;
       const html='<a class="btn purple" target="_blank" rel="noopener noreferrer" href="'+netflix+'">▶ Zoek op Netflix</a>'+
         '<a class="btn blue" target="_blank" rel="noopener noreferrer" href="'+justwatch+'">Bekijk op JustWatch ↗</a>'+
         '<p class="filmNote">Netflix opent een zoekopdracht, geen gegarandeerde afspeelpagina. Beschikbaarheid verschilt per land en moment.</p>';
