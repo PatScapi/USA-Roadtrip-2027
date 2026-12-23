@@ -113,6 +113,190 @@
       "place": "Las Vegas, NV",
       "lon": -115.17454,
       "lat": 36.176487
+    },
+    {
+      "name": "Chevron",
+      "place": "Monterey, CA",
+      "lon": -121.88324,
+      "lat": 36.59973,
+      "address": "1042 Del Monte Ave",
+      "source": "turn123business43"
+    },
+    {
+      "name": "Speedway Express",
+      "place": "Santa Barbara, CA",
+      "lon": -119.71052,
+      "lat": 34.414936,
+      "address": "636 W Carrillo St",
+      "source": "turn123business52"
+    },
+    {
+      "name": "Shell",
+      "place": "Ventura, CA",
+      "lon": -119.27329,
+      "lat": 34.26755,
+      "address": "2099 E Harbor Blvd",
+      "source": "turn123business62"
+    },
+    {
+      "name": "Shell",
+      "place": "Palm Springs, CA",
+      "lon": -116.54532,
+      "lat": 33.827095,
+      "address": "300 N Indian Canyon Dr",
+      "source": "turn123business70"
+    },
+    {
+      "name": "Chevron",
+      "place": "Blythe, CA",
+      "lon": -114.60585,
+      "lat": 33.605858,
+      "address": "321 S Lovekin Blvd",
+      "source": "turn123business79"
+    },
+    {
+      "name": "Love's Travel Stop",
+      "place": "Quartzsite, AZ",
+      "lon": -114.241196,
+      "lat": 33.6573,
+      "address": "760 Quartzsite Blvd",
+      "source": "turn123business89"
+    },
+    {
+      "name": "Speedway",
+      "place": "Sedona, AZ",
+      "lon": -111.7624,
+      "lat": 34.780502,
+      "address": "6509 AZ-179",
+      "source": "turn123business99"
+    },
+    {
+      "name": "Speedway",
+      "place": "Flagstaff, AZ",
+      "lon": -111.6609,
+      "lat": 35.19002,
+      "address": "1050 S Milton Rd",
+      "source": "turn123business102"
+    },
+    {
+      "name": "Maverik",
+      "place": "Williams, AZ",
+      "lon": -112.19267,
+      "lat": 35.260906,
+      "address": "1022 N Grand Canyon Blvd",
+      "source": "turn123business111"
+    },
+    {
+      "name": "Conoco",
+      "place": "Cameron, AZ",
+      "lon": -111.425575,
+      "lat": 35.85343,
+      "address": "465 US-89 S",
+      "source": "turn123business114"
+    },
+    {
+      "name": "Maverik",
+      "place": "Monticello, UT",
+      "lon": -109.33777,
+      "lat": 37.873257,
+      "address": "265 E Center St",
+      "source": "turn123business118"
+    },
+    {
+      "name": "Phillips 66",
+      "place": "Torrey, UT",
+      "lon": -111.40244,
+      "lat": 38.299187,
+      "address": "865 E Highway 24",
+      "source": "turn123business122"
+    },
+    {
+      "name": "Phillips 66",
+      "place": "Escalante, UT",
+      "lon": -111.59891,
+      "lat": 37.77049,
+      "address": "79 E Main St",
+      "source": "turn123business124"
+    },
+    {
+      "name": "Shell",
+      "place": "Kanab, UT",
+      "lon": -112.52766,
+      "lat": 37.048317,
+      "address": "51 E Center St",
+      "source": "turn123business127"
+    },
+    {
+      "name": "Smith's Fuel Center",
+      "place": "St George, UT",
+      "lon": -113.593,
+      "lat": 37.109505,
+      "address": "20 N Bluff St",
+      "source": "turn123business135"
+    },
+    {
+      "name": "Maverik",
+      "place": "Mesquite, NV",
+      "lon": -114.063866,
+      "lat": 36.804375,
+      "address": "14 N Sandhill Blvd",
+      "source": "turn123business144"
+    },
+    {
+      "name": "Chevron",
+      "place": "Barstow, CA",
+      "lon": -116.99857,
+      "lat": 34.890102,
+      "address": "1700 E Main St",
+      "source": "turn123business151"
+    },
+    {
+      "name": "Shell",
+      "place": "Mojave, CA",
+      "lon": -118.17405,
+      "lat": 35.054455,
+      "address": "16048 Sierra Hwy",
+      "source": "turn123business156"
+    },
+    {
+      "name": "Chevron",
+      "place": "Bakersfield, CA",
+      "lon": -119.02151,
+      "lat": 35.38047,
+      "address": "2301 H St",
+      "source": "turn123business90"
+    },
+    {
+      "name": "Shell",
+      "place": "Fresno, CA",
+      "lon": -119.78467,
+      "lat": 36.731052,
+      "address": "2111 Ventura Ave",
+      "source": "turn123business169"
+    },
+    {
+      "name": "76",
+      "place": "Oakhurst, CA",
+      "lon": -119.646484,
+      "lat": 37.334194,
+      "address": "40475 CA-41",
+      "source": "turn123business174"
+    },
+    {
+      "name": "Chevron",
+      "place": "Mariposa, CA",
+      "lon": -119.97322,
+      "lat": 37.493423,
+      "address": "5177 CA-140",
+      "source": "turn123business115"
+    },
+    {
+      "name": "Chevron",
+      "place": "Merced, CA",
+      "lon": -120.49441,
+      "lat": 37.301834,
+      "address": "1415 R St",
+      "source": "turn123business61"
     }
   ]
 }
