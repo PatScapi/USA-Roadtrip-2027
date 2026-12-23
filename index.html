@@ -134,8 +134,8 @@ highlights.forEach(h=>{const [name,date,desc,lat,lng,cls,q,url]=h;const tourUrl=
     el.style.display='none';filmMarkers.push(el);
     el.addEventListener('click',()=>{
       const netflix='https://www.netflix.com/search?q='+encodeURIComponent(film);
-      const filmSlug=film.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-      const justwatch='https://www.justwatch.com/nl/movie/'+filmSlug;
+      const justwatchPages={"The Rock": "the-rock", "Mrs. Doubtfire": "mrs-doubtfire", "Vertigo": "vertigo", "The Pursuit of Happyness": "the-pursuit-of-happyness", "Forrest Gump": "forrest-gump", "La La Land": "la-la-land", "Rebel Without a Cause": "rebel-without-a-cause", "Pretty Woman": "pretty-woman", "Back to the Future": "back-to-the-future", "Once Upon a Time in Hollywood": "once-upon-a-time-in-hollywood", "Stagecoach": "stagecoach", "2001: A Space Odyssey": "2001-a-space-odyssey", "Ocean's Eleven": "oceans-eleven", "The Hangover": "the-hangover", "Rain Man": "rain-man", "Star Trek V: The Final Frontier": "star-trek-v-the-final-frontier"};
+      const justwatch="https://www.justwatch.com/nl/movie/"+justwatchPages[film];
       const html='<a class="btn purple" target="_blank" rel="noopener noreferrer" href="'+netflix+'">▶ Zoek op Netflix</a>'+
         '<a class="btn blue" target="_blank" rel="noopener noreferrer" href="'+justwatch+'">Bekijk op JustWatch ↗</a>'+
         '<p class="filmNote">Netflix opent een zoekopdracht, geen gegarandeerde afspeelpagina. Beschikbaarheid verschilt per land en moment.</p>';
