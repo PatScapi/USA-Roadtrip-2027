@@ -33,14 +33,19 @@
       "source": "https://pixabay.com/photos/pismo-beach-california-usa-3598669/"
     },
     {
-      "title": "Duinen bij Pismo",
-      "url": "https://cdn.pixabay.com/photo/2014/06/03/06/13/pismo-360989_1280.jpg",
-      "source": "https://pixabay.com/photos/pismo-dunes-california-360989/"
-    },
-    {
       "title": "Pier van Pismo Beach",
       "url": "https://cdn.pixabay.com/photo/2016/08/11/23/48/pismo-beach-1587289_960_720.jpg",
       "source": "https://pixabay.com/photos/pismo-beach-california-pier-1587289/"
+    },
+    {
+      "title": "Mission Santa Ines in de regio",
+      "url": "https://www.discover-central-california.com/wp-content/uploads/2022/11/santa-ines-mission-california-exterior.jpg",
+      "source": "https://www.discover-central-california.com/mission-santa-ines/"
+    },
+    {
+      "title": "Duinen bij Pismo",
+      "url": "https://cdn.pixabay.com/photo/2014/06/03/06/13/pismo-360989_1280.jpg",
+      "source": "https://pixabay.com/photos/pismo-dunes-california-360989/"
     },
     {
       "title": "Bloemen aan de kust",
@@ -104,9 +109,29 @@
   ],
   "Moab": [
     {
+      "title": "Delicate Arch",
+      "url": "https://cdn.pixabay.com/photo/2011/01/17/18/06/delicate-arch-4615_1280.jpg",
+      "source": "https://pixabay.com/images/search/moab/"
+    },
+    {
+      "title": "Balanced Rock",
+      "url": "https://cdn.pixabay.com/photo/2019/11/27/00/45/balanced-rock-4655829_1280.jpg",
+      "source": "https://pixabay.com/photos/balanced-rock-moab-utah-utah-4655829/"
+    },
+    {
       "title": "Rotsboog bij Moab",
       "url": "https://cdn.pixabay.com/photo/2016/04/12/06/01/moab-1323785_1280.jpg",
       "source": "https://pixabay.com/photos/moab-utah-arches-desert-landscape-1323785/"
+    },
+    {
+      "title": "Delicate Arch bij zonlicht",
+      "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_800,q_75,w_1200/v1/clients/grandcountyut/delicate_arch_87315d07-04ea-4275-8790-0f1c019d1251.jpg",
+      "source": "https://www.discovermoab.com/attractions/arts-in-moab/photography/"
+    },
+    {
+      "title": "Arches National Park",
+      "url": "https://c.pxhere.com/photos/b6/02/delicate_arch_utah_arches_moab_landscape_rock_nature_scenic-556647.jpg!d",
+      "source": "https://pxhere.com/ko/photo/203226"
     }
   ],
   "Capitol-Reef": [
@@ -114,6 +139,26 @@
       "title": "Capitol Reef rotsen",
       "url": "https://cdn.pixabay.com/photo/2015/02/03/05/24/capitol-reef-622042_960_720.jpg",
       "source": "https://pixabay.com/photos/capitol-reef-rock-national-park-usa-622042/"
+    },
+    {
+      "title": "Hickman Bridge",
+      "url": "https://www.visitutah.com/azure/cmsroot/visitutah/media/site-assets/three-season-photography/mighty-5/capitol-reef/web2000_stock-photo-hickman-bridge-49803860_1.jpg?w=1160&h=754&mode=crop&quality=65",
+      "source": "https://www.visitutah.com/places-to-go/parks-outdoors/capitol-reef/camping"
+    },
+    {
+      "title": "Hickman Natural Bridge",
+      "url": "https://www.fodors.com/assets/destinations/650974/hickman-natural-bridge-capitol-reef-national-park-utah_980x650.jpg",
+      "source": "https://www.fodors.com/world/north-america/usa/utah/gallery/hickman-natural-bridge-capitol-reef-national-park-utah"
+    },
+    {
+      "title": "Capitol Reef panorama",
+      "url": "https://www.thewanderingsuitcase.com/wp-content/uploads/2020/06/Capitol-Reef-Hickman-Bridge.jpg",
+      "source": "https://www.thewanderingsuitcase.com/cant-miss-places-in-utah/"
+    },
+    {
+      "title": "Hickman Bridge rotsboog",
+      "url": "https://i.redd.it/p3ur4fxzjg591.jpg",
+      "source": "https://www.reddit.com/r/EarthPorn/comments/vbn88j/hickman_bridge_capitol_reef_national_park_utah_oc/"
     }
   ],
   "Grand-Canyon": [
@@ -179,6 +224,11 @@
   ],
   "Las-Vegas": [
     {
+      "title": "Bellagio-fonteinen",
+      "url": "https://cdn.pixabay.com/photo/2013/11/13/11/49/las-vegas-209936_960_720.jpg",
+      "source": "https://pixabay.com/photos/las-vegas-bellagio-fountain-209936/"
+    },
+    {
       "title": "Las Vegas Strip",
       "url": "https://cdn.pixabay.com/photo/2013/04/18/05/47/vegas-105507_960_720.jpg",
       "source": "https://pixabay.com/photos/vegas-strip-night-sky-las-vegas-105507/"
@@ -189,14 +239,14 @@
       "source": "https://pixabay.com/photos/las-vegas-nevada-night-evening-395426/"
     },
     {
-      "title": "Skyline vanuit het noorden",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Las_Vegas_Skyline_at_night_North_%287314937576%29.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Skyline_at_night_North_(7314937576).jpg"
-    },
-    {
       "title": "Paris Las Vegas",
       "url": "https://cdn.pixabay.com/photo/2016/11/21/17/34/las-vegas-1846684_1280.jpg",
       "source": "https://pixabay.com/ko/images/search/paris%20eiffel%20tower/"
+    },
+    {
+      "title": "Skyline vanuit het noorden",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Las_Vegas_Skyline_at_night_North_%287314937576%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Skyline_at_night_North_(7314937576).jpg"
     }
   ],
   "Palm-Springs": [
@@ -228,9 +278,14 @@
   ],
   "Bakersfield": [
     {
-      "title": "Kern River",
-      "url": "https://cdn.pixabay.com/photo/2016/09/25/10/33/kern-river-1693392_1280.jpg",
-      "source": "https://pixabay.com/photos/kern-river-outdoors-nature-water-1693392/"
+      "title": "Fox Theater Bakersfield",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/2009-0726-CA-Bakersfield-FoxTheater.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2009-0726-CA-Bakersfield-FoxTheater.jpg"
+    },
+    {
+      "title": "Buck Owens Crystal Palace",
+      "url": "https://rvingwithrex.com/wp-content/uploads/2021/03/Buck-Owens-Crystal-Palace_3773.jpg",
+      "source": "https://rvingwithrex.com/2021/03/11/visit-friendly-bakersfield-the-southern-gateway-to-the-central-valley/"
     },
     {
       "title": "Downtown Bakersfield",
@@ -238,19 +293,14 @@
       "source": "https://en.wikipedia.org/wiki/File:DowntownBakersfield.jpg"
     },
     {
-      "title": "Sequoia-bos in de regio",
-      "url": "https://cdn.pixabay.com/photo/2020/03/12/23/59/sequoia-4926466_1280.jpg",
-      "source": "https://pixabay.com/photos/search/sequoia-national-park/"
+      "title": "Kern River",
+      "url": "https://cdn.pixabay.com/photo/2016/09/25/10/33/kern-river-1693392_1280.jpg",
+      "source": "https://pixabay.com/photos/kern-river-outdoors-nature-water-1693392/"
     },
     {
       "title": "Weg door Sequoia National Park",
       "url": "https://cdn.pixabay.com/photo/2015/04/13/05/11/sequoia-720000_1280.jpg",
       "source": "https://pixabay.com/photos/sequoia-national-park-trees-forest-720000/"
-    },
-    {
-      "title": "Rotsen in Sequoia National Park",
-      "url": "https://cdn.pixabay.com/photo/2020/01/14/13/34/sequoia-national-park-4765067_1280.jpg",
-      "source": "https://pixabay.com/photos/search/sequoia-national-park/"
     }
   ],
   "Page": [
