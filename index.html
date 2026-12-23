@@ -166,7 +166,7 @@ routePOIs.forEach(p=>{const [routeIndex,name,desc,lat,lng]=p;const cb=()=>{info.
   async function fuelFetch(batch,radius,signal){
     const around=batch.map(x=>`node(around:${radius*1000},${x.point[1].toFixed(5)},${x.point[0].toFixed(5)})["amenity"="fuel"];way(around:${radius*1000},${x.point[1].toFixed(5)},${x.point[0].toFixed(5)})["amenity"="fuel"];`).join('');
     const query='[out:json][timeout:35];('+around+');out center;';
-    const res=await fetch('https://overpass-api.de/api/interpreter',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'data='+encodeURIComponent(query),signal});
+    const res=await fetch('https://overpass.private.coffee/api/interpreter?data='+encodeURIComponent(query),{method:'GET',signal});
     if(!res.ok)throw Error('Overpass HTTP '+res.status);
     return (await res.json()).elements||[];
   }
@@ -176,7 +176,7 @@ routePOIs.forEach(p=>{const [routeIndex,name,desc,lat,lng]=p;const cb=()=>{info.
     const step=Number(document.getElementById('fuelInterval').value),radius=Number(document.getElementById('fuelRadius').value);
     const samples=fuelSamples(fuelRoute,step);if(!samples.length){fuelSetStatus('Te weinig routegegevens om tankmomenten te bepalen.');return}
     fuelSetStatus('Zoeken bij '+samples.length+' mogelijke tankmomenten…');
-    const found=new Map(),missing=[];let failures=0;
+    const found=new Map(),missing=[];let failures=0,firstError='';
     for(let offset=0;offset<samples.length;offset+=12){
       if(run!==fuelRequest)return;
       const batch=samples.slice(offset,offset+12);
@@ -184,7 +184,7 @@ routePOIs.forEach(p=>{const [routeIndex,name,desc,lat,lng]=p;const cb=()=>{info.
         const elements=await fuelFetch(batch,radius);
         const candidates=elements.map(e=>({id:e.type+':'+e.id,point:[e.lon??e.center?.lon,e.lat??e.center?.lat],tags:e.tags||{}})).filter(e=>e.point.every(Number.isFinite));
         for(const sample of batch){const near=candidates.map(e=>({...e,dist:fuelDistance(sample.point,e.point)})).filter(e=>e.dist<=radius).sort((a,b)=>a.dist-b.dist)[0];if(near){const old=found.get(near.id);if(!old||sample.km<old.km)found.set(near.id,{...near,km:sample.km})}else missing.push(sample.km)}
-      }catch(e){failures+=batch.length;}
+      }catch(e){failures+=batch.length;if(!firstError)firstError=String(e.message||e);}
       fuelSetStatus('Zoekvoortgang: '+Math.min(offset+12,samples.length)+' / '+samples.length+' meetpunten…');
     }
     if(run!==fuelRequest)return;
@@ -199,6 +199,22 @@ routePOIs.forEach(p=>{const [routeIndex,name,desc,lat,lng]=p;const cb=()=>{info.
           '<a class="btn blue" target="_blank" rel="noopener noreferrer" href="'+google+'">Navigeren via Google Maps ↗</a>');
       };
     });
+    if(!fuelMarkers.length && failures===samples.length){
+      // Overpass is unavailable: show search points, NOT fabricated petrol stations.
+      samples.forEach(sample=>{
+        const el=document.createElement('button');el.type='button';el.className='fuelMarker';el.textContent='?';el.title='Zoek tankstation rond '+sample.km+' km';
+        el.style.background='#e9e9e9';
+        const marker=new maplibregl.Marker({element:el}).setLngLat(sample.point).addTo(map);fuelMarkers.push(marker);
+        el.onclick=()=>{
+          const query='gas stations near '+sample.point[1]+','+sample.point[0];
+          const url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query);
+          show('⛽ Zoek tankstation','Rond '+sample.km+' km vanaf vertrek','OpenStreetMap kon geen stations ophalen. Dit is een zoekpunt, geen bevestigd tankstation.',
+            '<a class="btn blue" target="_blank" rel="noopener noreferrer" href="'+url+'">Zoeken via Google Maps ↗</a>');
+        };
+      });
+      fuelSetStatus('Overpass is niet bereikbaar ('+firstError+').\n'+samples.length+' witte zoekpunten getoond, ongeveer iedere '+step+' km. Klik op een ? om tankstations in Google Maps te zoeken. Dit zijn geen bevestigde tankstations.');
+      return;
+    }
     fuelSetStatus(fuelMarkers.length+' tankstations gevonden bij '+samples.length+' zoekmomenten (ongeveer iedere '+step+' km).'+(missing.length?'\nGeen station gevonden bij circa '+missing.slice(0,15).map(Math.round).join(', ')+(missing.length>15?'…':'')+' km.':'')+(failures?'\nLet op: '+failures+' zoekpunten konden niet worden gecontroleerd door een API-fout.':'')+'\nDe kilometerstand is bij benadering; de afstand tot de route is niet exact berekend.');
   }
   document.getElementById('fuelSearch').onclick=fuelSearch;
