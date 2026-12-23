@@ -134,9 +134,9 @@ highlights.forEach(h=>{const [name,date,desc,lat,lng,cls,q,url]=h;const tourUrl=
     el.style.display='none';filmMarkers.push(el);
     el.addEventListener('click',()=>{
       const netflix='https://www.netflix.com/search?q='+encodeURIComponent(film);
-      const justwatch='https://www.justwatch.com/nl/zoeken?q='+encodeURIComponent(film);
+      const justwatch='https://www.google.com/search?q='+encodeURIComponent('site:justwatch.com/nl/film/ '+film+' '+year);
       const html='<a class="btn purple" target="_blank" rel="noopener noreferrer" href="'+netflix+'">▶ Zoek op Netflix</a>'+
-        '<a class="btn blue" target="_blank" rel="noopener noreferrer" href="'+justwatch+'">Waar te kijken? ↗</a>'+
+        '<a class="btn blue" target="_blank" rel="noopener noreferrer" href="'+justwatch+'">Zoek op JustWatch ↗</a>'+
         '<p class="filmNote">Netflix opent een zoekopdracht, geen gegarandeerde afspeelpagina. Beschikbaarheid verschilt per land en moment.</p>';
       show('🎬 '+film+' ('+year+')',place,scene,html);
     });
