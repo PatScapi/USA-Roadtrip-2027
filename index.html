@@ -201,8 +201,7 @@ routePOIs.forEach(p=>{const [routeIndex,name,desc,lat,lng]=p;const cb=()=>{info.
       }
       matches.sort((a,b)=>a.km-b.km);
       // Het interval is een minimale spreiding van de getoonde stations.
-      const chosen=[];
-      for(const st of matches){if(!chosen.length||st.km-chosen[chosen.length-1].km>=step*0.65)chosen.push(st)}
+      const chosen=matches; // Toon alle gevonden stations; geen kunstmatige uitdunning.
       for(const st of chosen){
         const el=document.createElement('button');el.type='button';el.className='fuelMarker';el.textContent='⛽';
         el.title=st.name+' · '+st.place;
@@ -213,7 +212,7 @@ routePOIs.forEach(p=>{const [routeIndex,name,desc,lat,lng]=p;const cb=()=>{info.
           '<a class="btn blue" target="_blank" rel="noopener noreferrer" href="'+url+'">Open Google Maps ↗</a>');
         };
       }
-      fuelSetStatus(chosen.length+' bevestigde locaties uit fuel.json zichtbaar ('+matches.length+' binnen '+radius+' km van de route). Dit is een eerste selectie, GEEN volledige dekking iedere '+step+' km. Geen live API nodig.');
+      fuelSetStatus(chosen.length+' bevestigde locaties uit fuel.json zichtbaar ('+matches.length+' binnen '+radius+' km van de route). Dit is een beperkte selectie van bekende stations, niet gegarandeerd iedere '+step+' km. Geen live API nodig.');
     }catch(e){if(run===fuelRequest)fuelSetStatus('Kon fuel.json niet laden: '+e.message+'. Upload fuel.json naast index.html naar GitHub.');}
   }
   document.getElementById('fuelSearch').onclick=fuelSearch;

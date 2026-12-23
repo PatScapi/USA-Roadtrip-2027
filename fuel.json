@@ -41,6 +41,78 @@
       "place": "Baker, CA",
       "lon": -116.06939,
       "lat": 35.269356
+    },
+    {
+      "name": "Shell",
+      "place": "Pismo Beach, CA",
+      "lon": -120.63013,
+      "lat": 35.137257
+    },
+    {
+      "name": "76",
+      "place": "Santa Monica, CA",
+      "lon": -118.47087,
+      "lat": 34.025467
+    },
+    {
+      "name": "Shell",
+      "place": "Los Angeles, CA",
+      "lon": -118.453514,
+      "lat": 34.04466
+    },
+    {
+      "name": "Shell",
+      "place": "Scottsdale, AZ",
+      "lon": -111.89991,
+      "lat": 33.50902
+    },
+    {
+      "name": "Circle K",
+      "place": "Scottsdale, AZ",
+      "lon": -111.9083,
+      "lat": 33.47994
+    },
+    {
+      "name": "Shell",
+      "place": "Page, AZ",
+      "lon": -111.44461,
+      "lat": 36.895645
+    },
+    {
+      "name": "Maverik",
+      "place": "Page, AZ",
+      "lon": -111.48295,
+      "lat": 36.908573
+    },
+    {
+      "name": "Marathon",
+      "place": "Page, AZ",
+      "lon": -111.484055,
+      "lat": 36.90431
+    },
+    {
+      "name": "Chevron",
+      "place": "Bryce Canyon City, UT",
+      "lon": -112.21747,
+      "lat": 37.711327
+    },
+    {
+      "name": "Exxon",
+      "place": "Moab, UT",
+      "lon": -109.55052,
+      "lat": 38.576687
+    },
+    {
+      "name": "Chevron",
+      "place": "Las Vegas, NV",
+      "lon": -115.13751,
+      "lat": 36.143585
+    },
+    {
+      "name": "Texaco",
+      "place": "Las Vegas, NV",
+      "lon": -115.17454,
+      "lat": 36.176487
     }
   ]
 }
