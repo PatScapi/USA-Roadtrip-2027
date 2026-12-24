@@ -82,18 +82,21 @@ const locationFacts={"hotel":[[["San Francisco","De Golden Gate Bridge is Intern
 function init(){const map=new maplibregl.Map({container:'map',style:'https://tiles.openfreemap.org/styles/liberty',center:[-116.7,36.2],zoom:4.6,minZoom:3,maxZoom:18,scrollZoom:true,dragPan:true,doubleClickZoom:true,touchZoomRotate:true,keyboard:true,attributionControl:true,canvasContextAttributes:{antialias:true}});document.querySelector('#map')._mapResize=()=>map.resize();map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-left');map.addControl(new maplibregl.FullscreenControl(),'top-left');const bounds=new maplibregl.LngLatBounds();function markerEl(cls,text){const e=document.createElement('button');e.type='button';e.className='marker '+cls;e.textContent=text;return e}function list(panel,heading,sub,marker,cb,type,index){const w=document.createElement('div');w.className='itemwrap';const b=document.createElement('button');b.type='button';b.className='item';b.innerHTML=`<b>${heading}</b><small>${sub}</small>`;b.onclick=()=>{map.flyTo({center:marker.getLngLat(),zoom:11,duration:1100});cb()};w.appendChild(b);if(type==='hotel'||type==='route'){const t=document.createElement('button');t.type='button';t.className='tipbtn';t.textContent='Tips';t.onclick=()=>showTips(type,index);w.appendChild(t);const f=document.createElement('button');f.type='button';f.className='tipbtn factbtn';f.textContent='💡 Weetjes';f.onclick=()=>showLocalFacts(type,index);w.appendChild(f)}document.querySelector('#'+panel).appendChild(w)}
   // Stadstours are independent of the orange main itinerary and can be extended per hotel city.
   const cityTours={
-    'Los Angeles':{mode:'driving',
-      stops:[
-        ['The Garland · vertrek',34.144,-118.370,'Vertrek en terugkomst bij jullie hotel.'],
-        ['Lake Hollywood Park',34.1253,-118.3265,'Uitzicht op het Hollywood Sign.'],
-        ['Hollywood Walk of Fame / TCL Chinese Theatre',34.1016,-118.3409,'Filmsterren, handafdrukken en Hollywood Boulevard.'],
-        ['Beverly Hills · Sunset Boulevard',34.0873,-118.4146,'Autorondrit langs de villa’s vanaf openbare wegen. Respecteer privacy.'],
-        ['Rodeo Drive',34.0686,-118.4011,'Luxe winkels en bijzondere auto’s.'],
-        ['Original Farmers Market · lunch',34.0722,-118.3604,'Lunch met verschillende eetgelegenheden.'],
-        ['Santa Monica Beach & Pier',34.0094,-118.4973,'Strand, Pacific Park, reuzenrad en het einde van Route 66. Reken op circa 90 minuten en extra reistijd.'],
-        ['Griffith Observatory',34.1184,-118.3004,'Panorama over LA en het Hollywood Sign.'],
-        ['Universal CityWalk',34.1365,-118.3520,'Winkels, entertainment en avondactiviteit.'],
-        ['The Garland · terugkomst',34.144,-118.370,'Terug bij het hotel.']
+    'Los Angeles':{mode:'driving',stops:[
+        ['The Garland · vertrek',34.144,-118.370,'Start bij jullie hotel. Deze tour combineert bekende LA-plekken met 🎮 GTA V-inspiratielocaties. De GTA-verwijzingen zijn herkenningspunten, geen officiële Rockstar-opnamelocaties.'],
+        ['🎮 Hollywood Sign · Vinewood Sign',34.1253,-118.3265,'Vanaf Lake Hollywood Park zie je het Hollywood Sign. In GTA V herken je de parodie Vinewood Sign boven Los Santos. Mooie fotostop van circa 30 minuten.'],
+        ['🎮 Hollywood Bowl · Vinewood Bowl',34.1126,-118.3389,'Het openluchtamfitheater in de heuvels doet denken aan de Vinewood Bowl. Bekijk de opvallende ronde tribunes vanaf toegankelijke openbare plekken; evenemententoegang kan beperkt zijn.'],
+        ['🎮 Hollywood Walk of Fame / TCL Chinese Theatre',34.1016,-118.3409,'Zoek sterren op de Walk of Fame (Vinewood Walk of Fame in GTA V) en bekijk het TCL Chinese Theatre, inspiratie voor een filmtheater in Vinewood. Ook Dolby Theatre ligt vlakbij. Circa 40 minuten.'],
+        ['🎮 Capitol Records Building',34.1031,-118.3268,'De beroemde ronde platenmaatschappijtoren is een herkenbaar LA-icoon. GTA V bevat vergelijkbare Vinewood-architectuur; een exacte één-op-één tegenhanger is niet bevestigd. Korte fotostop.'],
+        ['🎮 Mulholland Drive / Hollywood Hills',34.1178,-118.3710,'Rijd over een geschikt openbaar deel van Mulholland Drive voor kronkelwegen, villa’s en uitzichten. Dit roept de sfeer van Vinewood Hills en Banham Canyon op. Stop uitsluitend waar parkeren is toegestaan.'],
+        ['🎮 Sunset Strip · West Hollywood',34.0905,-118.3850,'Rijd langs de legendarische muziek- en comedystrip. Hier liggen onder meer Chateau Marmont, The Comedy Store, Whisky a Go Go, Rainbow Bar & Grill, Laugh Factory en Guitar Center. De sfeer doet denken aan West Vinewood; niet alle gebouwen zijn exacte GTA-kopieën.'],
+        ['🎮 Beverly Hills / Rockford Hills',34.0736,-118.4004,'Bekijk de palmbomen, luxe villa’s en Beverly Hills Sign in de openbare omgeving. GTA V noemt de vergelijkbare rijke wijk Rockford Hills. Respecteer de privacy van bewoners.'],
+        ['🎮 Rodeo Drive / Portola Drive',34.0686,-118.4011,'Luxe winkels, sportwagens en etalages maken deze straat leuk om te bekijken. In GTA V herken je dezelfde sfeer op Portola Drive in Rockford Hills. Circa 30 minuten.'],
+        ['Original Farmers Market · lunch',34.0722,-118.3604,'Lunch met keuze uit verschillende keukens en snacks. Handige pauze na Hollywood en Beverly Hills. Circa 60 minuten.'],
+        ['Santa Monica Beach & Pier',34.0094,-118.4973,'Strand, Pacific Park, reuzenrad en het einde van Route 66. De kust roept de sfeer van Del Perro Pier in GTA V op. Reken circa 90 minuten plus verkeer.'],
+        ['Griffith Observatory',34.1184,-118.3004,'Panorama over LA en het Hollywood Sign. Ideaal tegen zonsondergang; reken op parkeren en wachttijd.'],
+        ['Universal CityWalk',34.1365,-118.3520,'Winkels, entertainment en een mogelijke avondactiviteit vlak bij het hotel. Optioneel na een lange dag.'],
+        ['The Garland · terugkomst',34.144,-118.370,'Einde van de uitgebreide LA- en GTA V-tour. Door alle extra stops is dit een zeer volle dag: kies ter plekke welke korte GTA-fotostops jullie overslaan.']
       ]
     },
     'San Francisco':{mode:'walking',stops:[
@@ -132,9 +135,9 @@ function init(){const map=new maplibregl.Map({container:'map',style:'https://til
     map.addSource('city-tour',{type:'geojson',data:{type:'Feature',geometry:{type:'LineString',coordinates:points},properties:{}}});
     map.addLayer({id:'city-tour-line',type:'line',source:'city-tour',paint:{'line-color':'#167be2','line-width':5,'line-opacity':.95,'line-dasharray':[2,1]}});
     tour.stops.forEach((stop,i)=>{
-      const el=document.createElement('button');el.type='button';el.className='cityTourMarker';el.textContent=String(i+1);el.title=stop[0];
+      const el=document.createElement('button');el.type='button';el.className='cityTourMarker';el.textContent=(stop[0].includes('🎮')?'🎮':String(i+1));el.title=stop[0];if(stop[0].includes('🎮')){el.style.background='#8b38b6';el.style.color='#fff';el.style.borderColor='#f1c4ff';el.style.fontSize='15px';}
       const m=new maplibregl.Marker({element:el}).setLngLat(points[i]).addTo(map);cityTourMarkers.push(m);
-      el.onclick=()=>{const url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(stop[0]+' '+city);show((tour.mode==='walking'?'🚶 Stop ':'🚗 Stop ')+(i+1)+' · '+stop[0],city,stop[3],'<a class="btn blue" target="_blank" rel="noopener noreferrer" href="'+url+'">Navigeer met Google Maps ↗</a>')};
+      el.onclick=()=>{const url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(stop[0].replace(/^🎮\s*/, '').split(' · ')[0].split(' / ')[0]+' '+city);show((tour.mode==='walking'?'🚶 Stop ':'🚗 Stop ')+(i+1)+' · '+stop[0],city,stop[3],'<a class="btn blue" target="_blank" rel="noopener noreferrer" href="'+url+'">Navigeer met Google Maps ↗</a>')};
     });
     document.querySelectorAll('.cityTourBtn').forEach(b=>{b.classList.add('active');b.textContent=(tour.mode==='walking'?'🚶':'🚗')+' Stadstour uit'});
     const bb=new maplibregl.LngLatBounds();points.forEach(p=>bb.extend(p));map.fitBounds(bb,{padding:75,maxZoom:11,duration:850});
